@@ -6,14 +6,15 @@
   "v4_smart_system",
   "biz_hotel"
  ],
- "day": "2026-11-28",
- "count": 4,
+ "day": "2026-11-29",
+ "count": 1,
  "made": [
   "t0_1408",
   "t1_3065",
   "t2_2660",
   "t3_5293",
-  "fb_BetterBio_1"
+  "fb_BetterBio_1",
+  "fb_ReplyFast_2"
  ],
  "used_topics": [
   "लोकल बिझनेससाठी लोकेशन टॅग",
@@ -22,6 +23,7 @@
   "Insights मधून काय बघायचं"
  ],
  "used_fb": [
-  "Better Bio"
+  "Better Bio",
+  "Reply Fast"
  ]
 }
