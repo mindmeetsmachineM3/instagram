@@ -6,8 +6,8 @@
   "v4_smart_system",
   "biz_hotel"
  ],
- "day": "2026-11-29",
- "count": 4,
+ "day": "2026-11-30",
+ "count": 1,
  "made": [
   "t0_1408",
   "t1_3065",
@@ -17,7 +17,8 @@
   "fb_ReplyFast_2",
   "fb_HookFirst_3",
   "t7_8300",
-  "t8_6859"
+  "t8_6859",
+  "fb_OfferPost_4"
  ],
  "used_topics": [
   "लोकल बिझनेससाठी लोकेशन टॅग",
@@ -30,6 +31,7 @@
  "used_fb": [
   "Better Bio",
   "Reply Fast",
-  "Hook First"
+  "Hook First",
+  "Offer Post"
  ]
 }
