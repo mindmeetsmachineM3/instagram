@@ -7,7 +7,7 @@
   "biz_hotel"
  ],
  "day": "2026-11-30",
- "count": 2,
+ "count": 3,
  "made": [
   "t0_1408",
   "t1_3065",
@@ -19,7 +19,8 @@
   "t7_8300",
   "t8_6859",
   "fb_OfferPost_4",
-  "t10_4915"
+  "t10_4915",
+  "fb_OfferPost_5"
  ],
  "used_topics": [
   "लोकल बिझनेससाठी लोकेशन टॅग",
@@ -34,6 +35,7 @@
   "Better Bio",
   "Reply Fast",
   "Hook First",
+  "Offer Post",
   "Offer Post"
  ]
 }
