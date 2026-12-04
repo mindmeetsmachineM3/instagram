@@ -169,11 +169,22 @@ def caption(sv, niche):
             f"\n\n(Example: {niche}, sirf illustration hai.)\n\n{ask}")
 
 
-def pick(state, rng=random):
-    """next service: every service once (shuffled) before any repeats; niche rotates"""
-    q = state.setdefault("queue", [])
-    if not q:
+def pick(state, kind="reel", rng=random, only=None):
+    """next (service, niche) that was NEVER posted before as this kind (reel/carousel). Returns None when every combination is used up,
+    so nothing is ever repeated. Nothing is recorded here: post.py records it only after a successful post (see mark)."""
+    used = state.setdefault("used", {})
+    for _ in range(2):
+        q = state.setdefault("queue", {}).setdefault(kind, [])
+        while q:
+            sid = q.pop(0)
+            if only and sid != only:
+                continue
+            left = [n for n in NICHES if n not in used.get(f"{sid}|{kind}", [])]
+            if left:
+                return BY_ID[sid], left[0]
         q.extend(rng.sample([s["id"] for s in SERVICES], len(SERVICES)))
-    sid = q.pop(0)
-    n = state["niche_i"] = state.get("niche_i", 0) + 1
-    return BY_ID[sid], NICHES[n % len(NICHES)]
+    return None
+
+
+def mark(state, sid, niche, kind):
+    state.setdefault("used", {}).setdefault(f"{sid}|{kind}", []).append(niche)
