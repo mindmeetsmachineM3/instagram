@@ -4,8 +4,8 @@ import json
 import random
 
 BRAND = "Insta Automation AI"
-NICHES = ["Cafe", "Salon", "Clinic", "Gym", "Coaching Class", "Boutique", "Real Estate Agency", "Restaurant"]
-BASE_TAGS = "#instagramautomation #socialmediamarketing #smallbusinessindia #digitalmarketing #contentcreation #instaautomationai"
+NICHES = ["Cafe", "Corporates","Big Brands", "Salon", "Clinic", "Gym", "Coaching Class", "Boutique", "Real Estate Agency", "Restaurant"]
+BASE_TAGS = "#instagramautomation #Brands #BigBrands #socialmediamarketing #smallbusinessindia #digitalmarketing #contentcreation #instaautomationai"
 
 S = lambda **k: k
 SERVICES = [
