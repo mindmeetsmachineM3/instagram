@@ -50,9 +50,11 @@ def main():
         return
     kind = a.force or PLAN[st["count"] % len(PLAN)]
     scenes.HANDLE = os.getenv("IAA_HANDLE", "")
-    sv, niche = services.pick(st)
-    if a.service:
-        sv = services.BY_ID[a.service]
+    got = services.pick(st, kind, only=a.service)
+    if not got:
+        print("All unique posts are already used up, so nothing is posted again. Add new services/niches in services.py.")
+        return
+    sv, niche = got
     print(f"{kind.upper()}: {sv['title']} ({niche})")
     if kind == "reel":
         v = services.video(sv, niche)
@@ -69,6 +71,7 @@ def main():
             print("DRY RUN, not posting:", len(paths), "slides")
             return
         pid = ig.carousel(paths, cap)
+    services.mark(st, sv["id"], niche, kind)
     st["count"] += 1
     STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1))
     print("POSTED", kind, pid)
