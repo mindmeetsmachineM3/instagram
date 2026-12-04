@@ -13,8 +13,8 @@ API = "https://generativelanguage.googleapis.com/v1beta"
 VOICE = os.getenv("GEMINI_TTS_VOICE") or "Orus"
 MODELS = [m for m in dict.fromkeys([os.getenv("GEMINI_TTS_MODEL") or "", "gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"]) if m]
 LEGACY = ["gemini-2.5-flash-preview-tts"]
-STYLE = os.getenv("GEMINI_TTS_STYLE") or "a friendly, energetic young Indian male social-media coach speaking Marathi, clear and upbeat, confident and brisk, like a tech explainer reel"
-EDGE_VOICE = os.getenv("EDGE_VOICE") or "mr-IN-ManoharNeural"
+STYLE = os.getenv("GEMINI_TTS_STYLE") or "a friendly, energetic young Indian male tech explainer speaking natural Hinglish (Hindi with English words), clear, upbeat and confident, brisk reel pace"
+EDGE_VOICE = os.getenv("EDGE_VOICE") or "en-IN-PrabhatNeural"
 SPEED = float(os.getenv("IAA_SPEED") or 1.08)
 
 
