@@ -39,7 +39,12 @@ def mixc(a, b, k):
 @lru_cache(maxsize=None)
 def F(kind, size):
     p = {"lat": "Poppins-Bold.ttf", "latm": "Poppins-Medium.ttf", "dev": "NotoSansDevanagari-Bold.ttf"}[kind]
-    return ImageFont.truetype(str(BASE / "fonts" / p), int(size * S))
+    f = ImageFont.truetype(str(BASE / "fonts" / p), int(size * S))
+    try:
+        f.set_variation_by_name("Bold")          # only for variable fonts; static fonts raise and are fine as they are
+    except Exception:
+        pass
+    return f
 
 
 def is_dev(s):
