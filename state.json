@@ -1,1 +1,27 @@
-{}
+{
+ "day": "2026-12-05",
+ "count": 1,
+ "used": {
+  "process|reel": [
+   "Cafe"
+  ]
+ },
+ "queue": {
+  "reel": [
+   "brandkit",
+   "approval",
+   "dm",
+   "linkedin",
+   "carousel",
+   "who",
+   "report",
+   "reels",
+   "autopost",
+   "profile",
+   "reviews",
+   "multi",
+   "calendar",
+   "offers"
+  ]
+ }
+}
