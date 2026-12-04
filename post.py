@@ -1,6 +1,5 @@
-"""Daily auto-post planner. Each run posts ONE item: today's plan = reel, reel, carousel, reel (max 4/day).
-Reels: the 4 intro videos first, then fresh tip reels (Gemini topic + example + brand CTA). Carousel: tip carousel from the same kind of spec.
-python post.py [--dry-run] [--force reel|carousel] [--diagnose] [--fake] [--reset]"""
+"""Insta Automation AI daily auto-poster (Instagram only). Every post explains ONE of our services in Hinglish, with an illustrative example.
+Plan per day (4 posts): reel, reel, carousel, reel.  python post.py [--dry-run] [--force reel|carousel] [--service id] [--fake] [--diagnose] [--reset]"""
 import argparse
 import json
 import os
@@ -8,11 +7,11 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import car
 import ig
 import make
 import scenes
-import tips
-from scripts import VIDEOS
+import services
 
 STATE = Path(__file__).parent / "state.json"
 PLAN = ["reel", "reel", "carousel", "reel"]
@@ -26,14 +25,11 @@ def load():
         return {}
 
 
-def save(st):
-    STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1))
-
-
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--force", choices=["reel", "carousel"])
+    ap.add_argument("--service")
     ap.add_argument("--diagnose", action="store_true")
     ap.add_argument("--fake", action="store_true")
     ap.add_argument("--reset", action="store_true")
@@ -42,7 +38,7 @@ def main():
         ig.diagnose()
         return
     if a.reset:
-        save({})
+        STATE.write_text("{}")
         print("state reset")
         return
     st = load()
@@ -54,36 +50,27 @@ def main():
         return
     kind = a.force or PLAN[st["count"] % len(PLAN)]
     scenes.HANDLE = os.getenv("IAA_HANDLE", "")
-    posted = st.setdefault("posted", [])
-    made = st.setdefault("made", [])
+    sv, niche = services.pick(st)
+    if a.service:
+        sv = services.BY_ID[a.service]
+    print(f"{kind.upper()}: {sv['title']} ({niche})")
     if kind == "reel":
-        intro = [v for v in VIDEOS if v["id"] not in posted]
-        if intro:
-            v, how = intro[0], "intro"
-        else:
-            spec, how = tips.pick(st)
-            v = tips.video(spec)
-        make.render(v, a.fake, Path("/tmp/iaa_tmp") / v["id"])
-        mp4 = make.OUT / f"{v['id']}.mp4"
+        v = services.video(sv, niche)
+        mp4 = make.render(v, a.fake, Path("/tmp/iaa_tmp") / v["id"])
         cap = v["caption"] + "\n\n" + v["tags"]
-        print(f"REEL {v['id']} ({how})")
         if a.dry_run:
             print("DRY RUN, not posting:", mp4)
             return
         pid = ig.reel(str(mp4), cap)
-        (posted if how == "intro" else made).append(v["id"])
     else:
-        spec, how = tips.pick(st)
-        paths = tips.carousel(spec, make.OUT / f"car_{spec['id']}", os.getenv("IAA_HANDLE", ""))
-        cap = spec["caption"] + "\n\n🔍 उदाहरण: " + spec["example"]["biz"] + " (काल्पनिक उदाहरण)\n\nतुमच्या ब्रँडसाठी असं करून हवं असेल तर Insta Automation AI ला मेसेज करा.\n\n" + spec["tags"]
-        print(f"CAROUSEL {spec['id']} ({how}) slides={len(paths)}")
+        paths = car.render(sv, niche, make.OUT / f"car_{sv['id']}", scenes.HANDLE)
+        cap = services.caption(sv, niche) + "\n\n" + services.hashtags(sv)
         if a.dry_run:
-            print("DRY RUN, not posting")
+            print("DRY RUN, not posting:", len(paths), "slides")
             return
         pid = ig.carousel(paths, cap)
-        made.append(spec["id"])
     st["count"] += 1
-    save(st)
+    STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1))
     print("POSTED", kind, pid)
 
 
