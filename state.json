@@ -1,6 +1,6 @@
 {
  "day": "2026-12-07",
- "count": 1,
+ "count": 2,
  "used": {
   "process|reel": [
    "Cafe"
@@ -28,11 +28,13 @@
   ],
   "who|reel": [
    "Cafe"
+  ],
+  "report|reel": [
+   "Cafe"
   ]
  },
  "queue": {
   "reel": [
-   "report",
    "reels",
    "autopost",
    "profile",
