@@ -1,4 +1,4 @@
-name: IAA auto-post
+name:  auto-post
 # 4 posts a day: 09:00, 12:30, 17:00, 20:30 IST = reel, reel, carousel, reel. Edit the cron lines to change times.
 on:
   schedule:
