@@ -1,6 +1,6 @@
 {
  "day": "2026-12-11",
- "count": 1,
+ "count": 2,
  "used": {
   "process|reel": [
    "Cafe"
@@ -45,7 +45,8 @@
    "Cafe"
   ],
   "multi|reel": [
-   "Cafe"
+   "Cafe",
+   "Corporates"
   ],
   "calendar|reel": [
    "Cafe"
@@ -55,7 +56,22 @@
   ]
  },
  "queue": {
-  "reel": [],
+  "reel": [
+   "carousel",
+   "brandkit",
+   "autopost",
+   "dm",
+   "reviews",
+   "profile",
+   "approval",
+   "linkedin",
+   "report",
+   "process",
+   "offers",
+   "calendar",
+   "who",
+   "reels"
+  ],
   "carousel": [
    "report",
    "autopost",
