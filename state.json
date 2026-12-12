@@ -1,6 +1,6 @@
 {
- "day": "2026-12-12",
- "count": 4,
+ "day": "2026-12-13",
+ "count": 1,
  "used": {
   "process|reel": [
    "Cafe"
@@ -16,7 +16,8 @@
    "Cafe"
   ],
   "dm|reel": [
-   "Cafe"
+   "Cafe",
+   "Corporates"
   ],
   "linkedin|reel": [
    "Cafe"
@@ -63,7 +64,6 @@
  },
  "queue": {
   "reel": [
-   "dm",
    "reviews",
    "profile",
    "approval",
