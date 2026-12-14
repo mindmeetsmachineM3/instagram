@@ -1,6 +1,6 @@
 {
- "day": "2026-12-14",
- "count": 2,
+ "day": "2026-12-15",
+ "count": 1,
  "used": {
   "process|reel": [
    "Cafe"
@@ -35,7 +35,8 @@
    "Cafe"
   ],
   "report|reel": [
-   "Cafe"
+   "Cafe",
+   "Corporates"
   ],
   "reels|reel": [
    "Cafe"
@@ -71,7 +72,6 @@
  },
  "queue": {
   "reel": [
-   "report",
    "process",
    "offers",
    "calendar",
