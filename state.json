@@ -1,9 +1,10 @@
 {
  "day": "2026-12-15",
- "count": 1,
+ "count": 2,
  "used": {
   "process|reel": [
-   "Cafe"
+   "Cafe",
+   "Corporates"
   ],
   "brandkit|reel": [
    "Cafe",
@@ -72,7 +73,6 @@
  },
  "queue": {
   "reel": [
-   "process",
    "offers",
    "calendar",
    "who",
