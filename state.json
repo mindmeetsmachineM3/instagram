@@ -1,10 +1,11 @@
 {
- "day": "2026-12-16",
- "count": 4,
+ "day": "2026-12-17",
+ "count": 1,
  "used": {
   "process|reel": [
    "Cafe",
-   "Corporates"
+   "Corporates",
+   "Big Brands"
   ],
   "brandkit|reel": [
    "Cafe",
@@ -82,7 +83,22 @@
   ]
  },
  "queue": {
-  "reel": [],
+  "reel": [
+   "linkedin",
+   "reviews",
+   "calendar",
+   "who",
+   "multi",
+   "dm",
+   "reels",
+   "offers",
+   "approval",
+   "report",
+   "autopost",
+   "brandkit",
+   "profile",
+   "carousel"
+  ],
   "carousel": [
    "multi",
    "calendar",
