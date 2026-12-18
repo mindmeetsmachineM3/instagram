@@ -1,6 +1,6 @@
 {
- "day": "2026-12-18",
- "count": 4,
+ "day": "2026-12-19",
+ "count": 1,
  "used": {
   "process|reel": [
    "Cafe",
@@ -20,7 +20,8 @@
   ],
   "dm|reel": [
    "Cafe",
-   "Corporates"
+   "Corporates",
+   "Big Brands"
   ],
   "linkedin|reel": [
    "Cafe",
@@ -95,7 +96,6 @@
  },
  "queue": {
   "reel": [
-   "dm",
    "reels",
    "offers",
    "approval",
