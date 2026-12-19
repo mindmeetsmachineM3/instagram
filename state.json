@@ -1,6 +1,6 @@
 {
  "day": "2026-12-19",
- "count": 3,
+ "count": 4,
  "used": {
   "process|reel": [
    "Cafe",
@@ -74,7 +74,8 @@
   ],
   "offers|reel": [
    "Cafe",
-   "Corporates"
+   "Corporates",
+   "Big Brands"
   ],
   "report|carousel": [
    "Cafe"
@@ -100,7 +101,6 @@
  },
  "queue": {
   "reel": [
-   "offers",
    "approval",
    "report",
    "autopost",
