@@ -1,6 +1,6 @@
 {
  "day": "2026-12-20",
- "count": 2,
+ "count": 3,
  "used": {
   "process|reel": [
    "Cafe",
@@ -99,6 +99,9 @@
   ],
   "process|carousel": [
    "Cafe"
+  ],
+  "dm|carousel": [
+   "Cafe"
   ]
  },
  "queue": {
@@ -109,7 +112,6 @@
    "carousel"
   ],
   "carousel": [
-   "dm",
    "profile",
    "brandkit",
    "linkedin",
