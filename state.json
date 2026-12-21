@@ -1,6 +1,6 @@
 {
  "day": "2026-12-21",
- "count": 1,
+ "count": 2,
  "used": {
   "process|reel": [
    "Cafe",
@@ -59,7 +59,8 @@
   ],
   "profile|reel": [
    "Cafe",
-   "Corporates"
+   "Corporates",
+   "Big Brands"
   ],
   "reviews|reel": [
    "Cafe",
@@ -108,7 +109,6 @@
  },
  "queue": {
   "reel": [
-   "profile",
    "carousel"
   ],
   "carousel": [
