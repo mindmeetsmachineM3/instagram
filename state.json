@@ -1,6 +1,6 @@
 {
  "day": "2026-12-23",
- "count": 1,
+ "count": 2,
  "used": {
   "process|reel": [
    "Cafe",
@@ -47,7 +47,8 @@
   "report|reel": [
    "Cafe",
    "Corporates",
-   "Big Brands"
+   "Big Brands",
+   "Salon"
   ],
   "reels|reel": [
    "Cafe",
@@ -119,7 +120,6 @@
  },
  "queue": {
   "reel": [
-   "report",
    "reviews",
    "brandkit",
    "approval",
