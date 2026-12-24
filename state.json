@@ -1,6 +1,6 @@
 {
- "day": "2026-12-24",
- "count": 3,
+ "day": "2026-12-25",
+ "count": 1,
  "used": {
   "process|reel": [
    "Cafe",
@@ -82,7 +82,8 @@
   "calendar|reel": [
    "Cafe",
    "Corporates",
-   "Big Brands"
+   "Big Brands",
+   "Salon"
   ],
   "offers|reel": [
    "Cafe",
@@ -129,7 +130,6 @@
  },
  "queue": {
   "reel": [
-   "calendar",
    "carousel",
    "process",
    "who",
