@@ -1,11 +1,12 @@
 {
  "day": "2026-12-25",
- "count": 3,
+ "count": 4,
  "used": {
   "process|reel": [
    "Cafe",
    "Corporates",
-   "Big Brands"
+   "Big Brands",
+   "Salon"
   ],
   "brandkit|reel": [
    "Cafe",
@@ -134,7 +135,6 @@
  },
  "queue": {
   "reel": [
-   "process",
    "who",
    "autopost",
    "dm",
