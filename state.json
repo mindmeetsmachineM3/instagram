@@ -1,6 +1,6 @@
 {
  "day": "2026-12-26",
- "count": 2,
+ "count": 3,
  "used": {
   "process|reel": [
    "Cafe",
@@ -35,7 +35,8 @@
    "Salon"
   ],
   "approval|carousel": [
-   "Cafe"
+   "Cafe",
+   "Corporates"
   ],
   "carousel|reel": [
    "Cafe",
@@ -141,6 +142,21 @@
    "reels",
    "multi"
   ],
-  "carousel": []
+  "carousel": [
+   "calendar",
+   "process",
+   "carousel",
+   "autopost",
+   "report",
+   "multi",
+   "reels",
+   "dm",
+   "offers",
+   "brandkit",
+   "linkedin",
+   "who",
+   "reviews",
+   "profile"
+  ]
  }
 }
