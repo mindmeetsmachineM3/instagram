@@ -1,6 +1,6 @@
 {
  "day": "2026-12-27",
- "count": 3,
+ "count": 4,
  "used": {
   "process|reel": [
    "Cafe",
@@ -67,7 +67,8 @@
    "Cafe",
    "Corporates",
    "Big Brands",
-   "Salon"
+   "Salon",
+   "Clinic"
   ],
   "profile|reel": [
    "Cafe",
@@ -141,7 +142,22 @@
   ]
  },
  "queue": {
-  "reel": [],
+  "reel": [
+   "who",
+   "linkedin",
+   "brandkit",
+   "dm",
+   "carousel",
+   "approval",
+   "calendar",
+   "reviews",
+   "report",
+   "offers",
+   "process",
+   "reels",
+   "profile",
+   "multi"
+  ],
   "carousel": [
    "process",
    "carousel",
