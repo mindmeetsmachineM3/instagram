@@ -1,6 +1,6 @@
 {
- "day": "2026-12-28",
- "count": 3,
+ "day": "2026-12-29",
+ "count": 1,
  "used": {
   "process|reel": [
    "Cafe",
@@ -12,7 +12,8 @@
    "Cafe",
    "Corporates",
    "Big Brands",
-   "Salon"
+   "Salon",
+   "Clinic"
   ],
   "carousel|carousel": [
    "Cafe"
@@ -146,7 +147,6 @@
  },
  "queue": {
   "reel": [
-   "brandkit",
    "dm",
    "carousel",
    "approval",
