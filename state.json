@@ -1,6 +1,6 @@
 {
  "day": "2026-12-29",
- "count": 2,
+ "count": 3,
  "used": {
   "process|reel": [
    "Cafe",
@@ -16,7 +16,8 @@
    "Clinic"
   ],
   "carousel|carousel": [
-   "Cafe"
+   "Cafe",
+   "Corporates"
   ],
   "approval|reel": [
    "Cafe",
@@ -160,7 +161,6 @@
    "multi"
   ],
   "carousel": [
-   "carousel",
    "autopost",
    "report",
    "multi",
