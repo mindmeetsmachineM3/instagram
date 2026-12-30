@@ -1,6 +1,6 @@
 {
  "day": "2026-12-30",
- "count": 3,
+ "count": 4,
  "used": {
   "process|reel": [
    "Cafe",
@@ -87,7 +87,8 @@
    "Cafe",
    "Corporates",
    "Big Brands",
-   "Salon"
+   "Salon",
+   "Clinic"
   ],
   "multi|reel": [
    "Cafe",
@@ -153,7 +154,6 @@
  },
  "queue": {
   "reel": [
-   "reviews",
    "report",
    "offers",
    "process",
