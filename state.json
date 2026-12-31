@@ -1,12 +1,13 @@
 {
  "day": "2026-12-31",
- "count": 3,
+ "count": 4,
  "used": {
   "process|reel": [
    "Cafe",
    "Corporates",
    "Big Brands",
-   "Salon"
+   "Salon",
+   "Clinic"
   ],
   "brandkit|reel": [
    "Cafe",
@@ -157,7 +158,6 @@
  },
  "queue": {
   "reel": [
-   "process",
    "reels",
    "profile",
    "multi"
