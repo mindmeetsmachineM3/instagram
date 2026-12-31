@@ -1,6 +1,6 @@
 {
  "day": "2027-01-01",
- "count": 1,
+ "count": 2,
  "used": {
   "process|reel": [
    "Cafe",
@@ -84,7 +84,8 @@
    "Cafe",
    "Corporates",
    "Big Brands",
-   "Salon"
+   "Salon",
+   "Clinic"
   ],
   "reviews|reel": [
    "Cafe",
@@ -159,7 +160,6 @@
  },
  "queue": {
   "reel": [
-   "profile",
    "multi"
   ],
   "carousel": [
