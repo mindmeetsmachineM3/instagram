@@ -1,6 +1,6 @@
 {
- "day": "2026-12-31",
- "count": 4,
+ "day": "2027-01-01",
+ "count": 1,
  "used": {
   "process|reel": [
    "Cafe",
@@ -70,7 +70,8 @@
    "Cafe",
    "Corporates",
    "Big Brands",
-   "Salon"
+   "Salon",
+   "Clinic"
   ],
   "autopost|reel": [
    "Cafe",
@@ -158,7 +159,6 @@
  },
  "queue": {
   "reel": [
-   "reels",
    "profile",
    "multi"
   ],
