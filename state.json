@@ -1,6 +1,6 @@
 {
  "day": "2027-01-01",
- "count": 2,
+ "count": 3,
  "used": {
   "process|reel": [
    "Cafe",
@@ -129,7 +129,8 @@
    "Cafe"
   ],
   "multi|carousel": [
-   "Cafe"
+   "Cafe",
+   "Corporates"
   ],
   "calendar|carousel": [
    "Cafe",
@@ -163,7 +164,6 @@
    "multi"
   ],
   "carousel": [
-   "multi",
    "reels",
    "dm",
    "offers",
