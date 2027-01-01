@@ -1,6 +1,6 @@
 {
- "day": "2027-01-01",
- "count": 4,
+ "day": "2027-01-02",
+ "count": 1,
  "used": {
   "process|reel": [
    "Cafe",
@@ -57,7 +57,8 @@
    "Corporates",
    "Big Brands",
    "Salon",
-   "Clinic"
+   "Clinic",
+   "Gym"
   ],
   "report|reel": [
    "Cafe",
@@ -161,7 +162,22 @@
   ]
  },
  "queue": {
-  "reel": [],
+  "reel": [
+   "offers",
+   "calendar",
+   "process",
+   "report",
+   "reels",
+   "linkedin",
+   "brandkit",
+   "multi",
+   "autopost",
+   "approval",
+   "reviews",
+   "dm",
+   "carousel",
+   "profile"
+  ],
   "carousel": [
    "reels",
    "dm",
