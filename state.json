@@ -1,6 +1,6 @@
 {
  "day": "2027-01-02",
- "count": 1,
+ "count": 2,
  "used": {
   "process|reel": [
    "Cafe",
@@ -114,7 +114,8 @@
    "Corporates",
    "Big Brands",
    "Salon",
-   "Clinic"
+   "Clinic",
+   "Gym"
   ],
   "report|carousel": [
    "Cafe",
@@ -163,7 +164,6 @@
  },
  "queue": {
   "reel": [
-   "offers",
    "calendar",
    "process",
    "report",
