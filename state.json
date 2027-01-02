@@ -1,6 +1,6 @@
 {
  "day": "2027-01-02",
- "count": 2,
+ "count": 3,
  "used": {
   "process|reel": [
    "Cafe",
@@ -156,7 +156,8 @@
    "Cafe"
   ],
   "reels|carousel": [
-   "Cafe"
+   "Cafe",
+   "Corporates"
   ],
   "reviews|carousel": [
    "Cafe"
@@ -179,7 +180,6 @@
    "profile"
   ],
   "carousel": [
-   "reels",
    "dm",
    "offers",
    "brandkit",
